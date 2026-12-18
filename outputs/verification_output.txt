@@ -1,0 +1,7 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'OrbitCover.turn_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitCover.zero_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitCover.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitCover.forward_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitCover.backward_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  3072 sheets, 17 permutations, 32 Fourier orbits, 2224 ordered pairs, traces 0 and 1
